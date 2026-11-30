@@ -227,8 +227,8 @@ export const team = [
   },
   {
     name: "Usman",
-    badge: "CTO",
-    role: "Chief Technical Officer",
+    badge: "Co-founder",
+    role: "Co-founder",
     title: "Full-Stack AI Architect · Web · Mobile",
     image: "/myimage/usman_cto-960.webp",
     bio: "Expert Full-Stack AI Architect with 5+ years building scalable Generative-AI systems, custom web apps and SaaS platforms. I turn slow, outdated systems into fast, scalable, user-friendly products — architecting cross-platform mobile (React Native, Flutter) and high-concurrency web on Kubernetes & AWS.",
@@ -2063,7 +2063,7 @@ export const experiences = [
     bullets: [
       "Lead the design, engineering and launch of web, mobile and AI products for clients in the US, UK, Canada and Hong Kong.",
       "Own architecture and the hard parts personally; every build ships with CI/CD and monitoring. Defects in the work we delivered are fixed free for 35 days after handover.",
-      "A two-person studio: me and Usman (CTO). Client work so far has come through Fiverr, at a 5.0 rating across 50+ projects since 2022.",
+      "A two-person studio: me and Usman (co-founder). Client work so far has come through Fiverr, at a 5.0 rating across 50+ projects since 2022.",
     ],
     tags: ["Next.js", "React Native", "Node.js", "AWS", "AI"],
   },
