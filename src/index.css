@@ -30,13 +30,21 @@
    Below-the-fold sections keep using framer-motion: they animate on
    scroll, by which point the bundle has long since arrived. */
 
+/* rise-in and rise-in-sm move but do not fade (30 Nov 2026). They sit on
+   page headings and lead paragraphs, the elements Chrome picks as Largest
+   Contentful Paint. A composited animation from opacity 0 is only counted
+   once a later main-thread paint shows it, which on the live site came after
+   Google Analytics and Clarity had loaded: PageSpeed measured the guides'
+   mobile LCP at 6.4 s with the fade. Rising without the fade, the heading is
+   counted at first paint (2.9 s -> 2.5 s in a local Lighthouse run, before the
+   analytics delay). The motion stays; only the start from invisible goes. */
 @keyframes rise-in {
-  from { opacity: 0; transform: translateY(22px); }
-  to   { opacity: 1; transform: none; }
+  from { transform: translateY(22px); }
+  to   { transform: none; }
 }
 @keyframes rise-in-sm {
-  from { opacity: 0; transform: translateY(14px); }
-  to   { opacity: 1; transform: none; }
+  from { transform: translateY(14px); }
+  to   { transform: none; }
 }
 @keyframes pop-in {
   from { opacity: 0; transform: translateY(16px) scale(0.96); }
