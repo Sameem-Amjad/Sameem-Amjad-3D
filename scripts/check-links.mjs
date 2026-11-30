@@ -32,7 +32,7 @@ const UA =
 // Hosts that answer bots with a block rather than the page. A non-2xx from
 // these says nothing about whether the link works in a browser, so they are
 // reported separately instead of as failures.
-const BOT_HOSTILE = [/(^|\.)fiverr\.com$/, /(^|\.)linkedin\.com$/];
+const BOT_HOSTILE = [/(^|\.)fiverr\.com$/, /(^|\.)linkedin\.com$/, /(^|\.)upwork\.com$/];
 
 const walk = async (dir) => {
   const out = [];

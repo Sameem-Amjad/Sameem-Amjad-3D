@@ -98,6 +98,9 @@ const person = {
     links.github,
     links.x,
     links.fiverr,
+    links.upwork,
+    links.peopleperhour,
+    links.freelancer,
   ].filter(Boolean),
   /* How to reach him, stated as data. An assistant asked "how do I contact
      Sameem Amjad" can answer from this without scraping a button label. */

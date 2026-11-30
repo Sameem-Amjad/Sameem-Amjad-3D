@@ -27,6 +27,9 @@ const socials = [
   { label: "GitHub", href: links.github },
   { label: "X", href: links.x },
   { label: "Fiverr", href: links.fiverr },
+  { label: "Upwork", href: links.upwork },
+  { label: "PeoplePerHour", href: links.peopleperhour },
+  { label: "Freelancer.com", href: links.freelancer },
   { label: "DevoraX", href: links.devorax },
 ];
 

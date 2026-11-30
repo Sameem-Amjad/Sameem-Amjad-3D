@@ -67,6 +67,14 @@ export const links = {
   linkedin: "https://www.linkedin.com/in/sameem-amjad-dev",
   github: "https://github.com/Sameem-Amjad",
   x: "https://x.com/SameemAmjad",
+  // Marketplace profiles, added 30 Nov 2026 at Sameem's request; the same
+  // addresses thedevorax.tech lists (FOUNDER_PROFILES in its data/brand.ts).
+  // Share-tracking parameters removed. PeoplePerHour is where its
+  // pph.me/sameem-amjad short link redirects (the page's canonical URL).
+  upwork: "https://www.upwork.com/freelancers/~01138a1c09cad4ab6e",
+  peopleperhour:
+    "https://www.peopleperhour.com/freelancer/sameem-amjad-senior-backend-full-stack-engineer-zzyjxjay",
+  freelancer: "https://www.freelancer.com/u/sameemamjadarsu7",
 };
 
 /* A wa.me link with the first message already typed. The page it came from
