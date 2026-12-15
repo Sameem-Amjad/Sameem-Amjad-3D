@@ -213,13 +213,13 @@ const seoFiles = () => ({
 });
 
 // https://vitejs.dev/config/
-export default defineConfig(({ ssrBuild }) => ({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react(), seoFiles()],
   build: {
     rollupOptions: {
       /* Client build only. The SSR pass shares this config and treats react
          as external, so naming it in manualChunks there fails the build. */
-      output: ssrBuild
+      output: isSsrBuild
         ? {}
         : {
             /* Split the framework and animation libs out of the app chunk.
